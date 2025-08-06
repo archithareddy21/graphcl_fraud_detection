@@ -1,0 +1,31 @@
+# Byte-compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (raw & transformed)
+data/
+*.csv
+*.zip
+
+# Model artifacts
+*.pt
+*.pth
+
+# Streamlit cache & logs
+.streamlit/
+*.log
+
+# IDE files
+.vscode/
+.idea/
